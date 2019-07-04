@@ -1,6 +1,6 @@
 ## Create a new session
 
-**POST** `/api/v1/auth/sign_in`
+**POST** `/api/v1/users/sign_in`
 
 **PARAMS**
 ```javascript
