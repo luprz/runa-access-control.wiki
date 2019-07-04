@@ -29,7 +29,7 @@
 
 ## Destroy a session:
 
-**POST** `/api/v1/user/sign_out`
+**DELETE** `/api/v1/user/sign_out`
 
 **HEADER**
 
