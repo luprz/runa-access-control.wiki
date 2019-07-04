@@ -1,6 +1,6 @@
 ## Create a new session
 
-**POST** `/api/v1/user/sign_in`
+**POST** `/api/v1/users/sign_in`
 
 **PARAMS**
 ```javascript
@@ -29,7 +29,7 @@
 
 ## Destroy a session:
 
-**DELETE** `/api/v1/user/sign_out`
+**DELETE** `/api/v1/users/sign_out`
 
 **HEADER**
 
