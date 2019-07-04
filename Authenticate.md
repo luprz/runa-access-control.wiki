@@ -32,7 +32,7 @@
 
 **DELETE** `/api/v1/users/sign_out`
 
-**HEADER**
+**HEADERS**
 
 ```javascript
 "Content-Type" : application/json
