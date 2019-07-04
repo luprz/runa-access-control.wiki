@@ -40,12 +40,6 @@
 "client" : [client]
 "uid" : [uid]
 ```
-| Tables         | value            |
-| -------------- |:----------------:|
-| Content-Type   | application/json |
-| access-token   | [access-token]   |
-| client         | [client]         |
-| uid            | [uid]            |
 
 **RESPONSE**
 
