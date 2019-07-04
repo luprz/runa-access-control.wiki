@@ -1,7 +1,4 @@
-## Authentication
-
-
-#### Create a  session:
+## Create a new session
 
 **POST** `/api/v1/user/sign_in`
 
@@ -30,7 +27,7 @@
 }
 ```
 
-#### Destroy a  session:
+## Destroy a session:
 
 **POST** `/api/v1/user/sign_out`
 
