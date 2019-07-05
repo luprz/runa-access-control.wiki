@@ -51,7 +51,8 @@
   "administrator": {
     "name": "Sr. Administrator",
     "email": "admin@admin.com",
-    "password": "[PASSWORD]"
+    "password": "[PASSWORD]",
+    "position": "RRHH"
   }
 } 
 ```
