@@ -66,7 +66,8 @@
     "type": "administrators",
     "attributes": {
       "email": "admin@admin.com",
-      "name": "Sr. Administrator"
+      "name": "Sr. Administrator",
+      "position": "RRHH"
     }
   }
 }
@@ -94,7 +95,50 @@
     "type": "administrators",
     "attributes": {
       "email": "admin@admin.com",
-      "name": "Sr. Admin"
+      "name": "Sr. Admin",
+      "position": "RRHH"
+    }
+  }
+}
+```
+
+## Update a administrator:
+
+**PATCH** `/api/v1/administrators/:id`
+
+**HEADER**
+
+```javascript
+"Content-Type" : application/json
+"access-token":  [access-token]
+"client": [client]
+"uid": [uid]
+```
+
+**PARAMS**
+
+```javascript
+{
+  "administrator": {
+    "name": "Sr. Administrator",
+    "email": "admin@admin.com",
+    "password": "[PASSWORD]",
+    "position": "RRHH"
+  }
+} 
+```
+
+**RESPONSE**
+
+```javascript
+{
+  "data": {
+    "id": "14",
+    "type": "administrators",
+    "attributes": {
+      "email": "admin@admin.com",
+      "name": "Sr. Administrator",
+      "position": "RRHH"
     }
   }
 }
