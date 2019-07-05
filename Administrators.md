@@ -21,7 +21,8 @@
       "type": "administrators",
       "attributes": {
         "email": "admin@admin.com",
-        "name": "Sr. Administrator"
+        "name": "Sr. Administrator",
+        "position": "RRHH"
       }
     }
    ....
