@@ -72,7 +72,7 @@
 }
 ```
 
-## Show a administrator:
+## Show an administrator:
 
 **GET** `/api/v1/administrators/:id`
 
