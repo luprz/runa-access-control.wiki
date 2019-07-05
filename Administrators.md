@@ -71,3 +71,31 @@
   }
 }
 ```
+
+## Show a administrator:
+
+**GET** `/api/v1/administrators/:id`
+
+**HEADER**
+
+```javascript
+"Content-Type" : application/json
+"access-token":  [access-token]
+"client": [client]
+"uid": [uid]
+```
+
+**RESPONSE**
+
+```javascript
+{
+  "data": {
+    "id": "6",
+    "type": "administrators",
+    "attributes": {
+      "email": "admin@admin.com",
+      "name": "Sr. Admin"
+    }
+  }
+}
+```
