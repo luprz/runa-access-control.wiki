@@ -143,3 +143,24 @@
   }
 }
 ```
+
+## Delete an administrator:
+
+**DELETE** `/api/v1/administrators/:id`
+
+**HEADER**
+
+```javascript
+"Content-Type" : application/json
+"access-token":  [access-token]
+"client": [client]
+"uid": [uid]
+```
+
+**RESPONSE**
+
+```javascript
+
+  no_content
+
+```
